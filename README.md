@@ -35,6 +35,13 @@ For `Alt+1` through `Alt+5`: **select text first**, then press the shortcut.
 
 ```powershell
 winget install Microsoft.FoundryLocal
+foundry service init
+foundry service status #Get the port for connecting to foundry local - every restart you must get this port
+foundry model download deepseek-r1-7b
+foundry model download deepseek-r1-14b  #Could be slow
+foundry model download qwen2.5-coder-7b
+foundry model download phi3-mini-128k
+foundry model download phi-4
 ```
 
 ### 2. Import the macro into Word
