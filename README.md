@@ -1,4 +1,4 @@
-# FoundryAI — Word VBA Macro
+# Microsoft Foundry Local with Microsoft Word  
 
 **Version:** 4.3  
 **Integrates:** Microsoft Foundry Local with Microsoft Word  
